@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0119-pascals-triangle-ii) |
 | [0229-majority-element-ii](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0349-intersection-of-two-arrays) |
+| [0455-assign-cookies](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0455-assign-cookies) |
 | [0493-reverse-pairs](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0493-reverse-pairs) |
 | [1512-number-of-good-pairs](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/1512-number-of-good-pairs) |
 ## Matrix
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0125-valid-palindrome) |
 | [0349-intersection-of-two-arrays](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0349-intersection-of-two-arrays) |
+| [0455-assign-cookies](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0455-assign-cookies) |
 ## String
 |  |
 | ------- |
@@ -116,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0088-merge-sorted-array) |
 | [0229-majority-element-ii](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0349-intersection-of-two-arrays) |
+| [0455-assign-cookies](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0455-assign-cookies) |
 ## Counting
 |  |
 | ------- |
@@ -134,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0075-sort-colors) |
+| [0455-assign-cookies](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0455-assign-cookies) |
 ## Bubble Sort
 |  |
 | ------- |
@@ -227,4 +231,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0509-fibonacci-number) |
+## Greedy
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
