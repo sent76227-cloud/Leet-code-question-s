@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0455-assign-cookies) |
 | [0493-reverse-pairs](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0493-reverse-pairs) |
+| [0704-binary-search](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0704-binary-search) |
 | [1512-number-of-good-pairs](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/1512-number-of-good-pairs) |
 ## Matrix
 |  |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0349-intersection-of-two-arrays) |
 | [0493-reverse-pairs](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0493-reverse-pairs) |
+| [0704-binary-search](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0704-binary-search) |
 ## Binary Indexed Tree
 |  |
 | ------- |
