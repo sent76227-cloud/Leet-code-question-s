@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0119-pascals-triangle-ii) |
 | [0229-majority-element-ii](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0349-intersection-of-two-arrays) |
+| [0435-non-overlapping-intervals](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0455-assign-cookies) |
 | [0493-reverse-pairs](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0493-reverse-pairs) |
 | [1512-number-of-good-pairs](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/1512-number-of-good-pairs) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0119-pascals-triangle-ii) |
+| [0435-non-overlapping-intervals](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0509-fibonacci-number) |
 | [1025-divisor-game](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/1025-divisor-game) |
 ## Hash Table
@@ -118,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0088-merge-sorted-array) |
 | [0229-majority-element-ii](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0349-intersection-of-two-arrays) |
+| [0435-non-overlapping-intervals](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0455-assign-cookies) |
 ## Counting
 |  |
@@ -234,5 +237,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0435-non-overlapping-intervals](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
