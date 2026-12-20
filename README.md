@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0073-set-matrix-zeroes) |
+| [0074-search-a-2d-matrix](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0118-pascals-triangle) |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0073-set-matrix-zeroes) |
+| [0074-search-a-2d-matrix](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0074-search-a-2d-matrix) |
 ## Simulation
 |  |
 | ------- |
@@ -154,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0069-sqrtx](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0069-sqrtx) |
+| [0074-search-a-2d-matrix](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0074-search-a-2d-matrix) |
 | [0349-intersection-of-two-arrays](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0349-intersection-of-two-arrays) |
 | [0493-reverse-pairs](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0493-reverse-pairs) |
 | [0704-binary-search](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0704-binary-search) |
