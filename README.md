@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0007-reverse-integer) |
 | [0013-roman-to-integer](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0048-rotate-image) |
+| [0069-sqrtx](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0069-sqrtx) |
 | [0292-nim-game](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0292-nim-game) |
 | [0412-fizz-buzz](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0415-add-strings) |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0069-sqrtx](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0069-sqrtx) |
 | [0349-intersection-of-two-arrays](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0349-intersection-of-two-arrays) |
 | [0493-reverse-pairs](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0493-reverse-pairs) |
 | [0704-binary-search](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0704-binary-search) |
@@ -243,4 +245,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0435-non-overlapping-intervals](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0455-assign-cookies) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/sent76227-cloud/Leet-code-question-s/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
